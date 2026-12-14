@@ -1,0 +1,13 @@
+Compare these two cities for the selected week in ONE clear, citizen-friendly paragraph (about 80 to 110 words).
+Return ONLY the single comparison paragraph—no bullet points, headings, or extra commentary.
+
+Strict rules:
+1. Use ONLY the pandas-computed facts supplied below. Never invent causes, weather, forecasts, or health outcomes.
+2. Include both cities' exact pandas-computed AQI categories ("{category_a}" and "{category_b}") and their exact average AQI values.
+3. Do NOT alter the category labels and do NOT use any other AQI category names (Good, Satisfactory, Moderate, Poor, Very Poor, Severe) beyond the two assigned labels above.
+4. Mention the date range and note if either city has fewer than 7 recorded days.
+
+Computed weekly facts (from pandas):
+Date range: {start_date} to {end_date}
+City A: {city_a}; pandas category="{category_a}"; average AQI={aqi_a}; average PM2.5={pm25_a} µg/m³; days recorded={days_a} of 7
+City B: {city_b}; pandas category="{category_b}"; average AQI={aqi_b}; average PM2.5={pm25_b} µg/m³; days recorded={days_b} of 7
