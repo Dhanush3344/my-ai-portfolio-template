@@ -1,6 +1,6 @@
 # My AI Portfolio
 
-**Name:** 
+**Name:Dhanush RK
 **Course:** T.I.M.E. Generative AI Module
 **Batch / Year:** 
 
