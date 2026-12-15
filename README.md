@@ -57,8 +57,7 @@ A Streamlit application that turns daily air-quality CSV readings into a clear w
 ---
 
 ## 7. Live App Link
-- **Streamlit Community Cloud:** *(Pending deployment — after pushing to GitHub, deploy at [share.streamlit.io](https://share.streamlit.io/) with main file `app.py`, add `GROQ_API_KEY` in App Settings → Secrets, and paste the live URL here.)*
-
+https://app-template-kit---44110150-gmcrujpdcgyt47xyemhizd.streamlit.app/
 ---
 
 ## Local Setup & Run
