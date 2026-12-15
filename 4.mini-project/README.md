@@ -57,7 +57,7 @@ A Streamlit application that turns daily air-quality CSV readings into a clear w
 ---
 
 ## 7. Live App Link
-https://app-template-kit---44110150-gmcrujpdcgyt47xyemhizd.streamlit.app/
+https://app-template-kit---44110150-9jmqdos8wnnps8ueo25xkn.streamlit.app/
 ---
 
 ## Local Setup & Run
