@@ -3,6 +3,9 @@
 A Streamlit application that turns daily air-quality CSV readings into a clear weekly public report. Pandas computes all statistics and official AQI categories, and the Groq API writes a citizen-friendly weekly summary, three general safety precautions, and an optional two-city comparison.
 
 ---
+## Live App Link
+https://app-template-kit---44110150-9jmqdos8wnnps8ueo25xkn.streamlit.app/
+---
 
 ## 1. Problem & Dataset Source
 - **Problem:** Daily air-quality measurements (PM2.5, PM10, NO₂, and AQI) are difficult for residents to interpret as raw numbers. This app aggregates a selected city and 7-day window into verified statistics and translates them into a plain-language weekly public update without letting the LLM invent numbers or override official AQI categories.
@@ -56,9 +59,6 @@ A Streamlit application that turns daily air-quality CSV readings into a clear w
 
 ---
 
-## 7. Live App Link
-https://app-template-kit---44110150-9jmqdos8wnnps8ueo25xkn.streamlit.app/
----
 
 ## Local Setup & Run
 ```bash
