@@ -3,15 +3,15 @@
 https://app-template-kit---44110150-9jmqdos8wnnps8ueo25xkn.streamlit.app/
 
 **Name:Dhanush RK
-**Course:** T.I.M.E. Generative AI Module
-**Batch / Year:** 
+#**Course:** T.I.M.E. Generative AI Module
+**Batch: TI05 / Year:3rd 
 
 ## About me
-Write 2 to 3 lines about yourself.
+I developed an AI-Based City Air Quality Report Generator using Python, Streamlit, and Groq API. This project focuses on analyzing air quality data, visualizing pollution levels, and generating automated weekly public reports using Generative AI. Through this project, I gained practical knowledge of data analysis, API integration, prompt engineering, dashboard development, and cloud deployment.
 
 ## Skills I learned
-- 
-- 
+-Streamlit Dashboard Development 
+-Prompt Engineering 
 
 ## My work
 | Day | Folder | What is inside |
