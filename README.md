@@ -13,17 +13,17 @@ Project Name: City Air Quality Report Generator
 I developed an AI-Based City Air Quality Report Generator using Python, Streamlit, and Groq API. This project focuses on analyzing air quality data, visualizing pollution levels, and generating automated weekly public reports using Generative AI. Through this project, I gained practical knowledge of data analysis, API integration, prompt engineering, dashboard development, and cloud deployment.
 
 ## Skills I learned
-*Python Programming
-*Generative AI and Large Language Models (LLMs)
-*Prompt Engineering
-*AI-Assisted Coding and Debugging
-*Streamlit Application Development
-*Data Analysis using Pandas
-*Groq API Integration
-*CSV Data Processing
-*Git and GitHub
-*AI-Based Application Development
-*Testing and Responsible AI Usage
+Python Programming,
+Generative AI and Large Language Models (LLMs),
+Prompt Engineering,
+AI-Assisted Coding and Debugging,
+Streamlit Application Development,
+Data Analysis using Pandas,
+Groq API Integration,
+CSV Data Processing,
+Git and GitHub,
+AI-Based Application Development,
+Testing and Responsible AI Usage
 
 ## My work
 | Day | Folder | What is inside |
