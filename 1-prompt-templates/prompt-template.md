@@ -1,40 +1,61 @@
-# Prompt 01: <short title>
+# Prompt 01: <Python Programming Tutor>
 
-**Task:** what I wanted the AI to do
+**Task:** Learn Python programming from basic to intermediate level with simple examples.
 
 ## Weak prompt (before)
 ```
-paste the original prompt here
+Teach me Python.
 ```
-1. get a simple explanation of how the stock market works for first year student.
-Weak prompt: "Teach me to edit a travel video without footage."
 
 ## Improved prompt (after)
 ```
-ROLE: You are an experienced video editing mentor who specializes in cinematic short-form travel content.
-TASK: Teach me step-by-step how to create and edit a 10-second travel vlog reel from scratch, without using any personal raw footage.
-CONTEXT: I am a beginner making a Goa beach sunset reel for Instagram Reels, aimed at 18–25-year-olds who love budget travel, using only free stock footage or AI-generated clips.
-INSTRUCTIONS / CONSTRAINTS: Explain how to source or generate 3–4 matching vertical 9:16 clips (golden-hour beach, palm trees, beach shack, waves at sunset) with no faces or logos; cover cutting them into a 10-second sequence ending on a slow-motion sunset, adding smooth transitions, syncing to soft upbeat royalty-free music, warm dreamy color grading, and one "Goa Vibes" caption; avoid jargon and paid plugins, and include one common beginner mistake to avoid.
-FORMAT / AUDIENCE / TONE: A clear, numbered step-by-step guide tailored for a beginner; encouraging, practical, and easy to follow.
+ROLE: You are an experienced Python programming tutor.
+
+TASK: Teach me Python programming from beginner to intermediate level.
+
+CONTEXT: I am a first-year Computer Science Engineering student with basic computer knowledge and limited programming experience.
+
+INSTRUCTIONS / CONSTRAINTS:
+1. Explain Python concepts in simple English.
+2. Start with variables, data types, operators, and conditional statements.
+3. Explain loops, functions, lists, tuples, dictionaries, and sets.
+4. Provide a small Python program for every concept.
+5. Show the expected output for each program.
+6. Include two practical examples for important topics.
+7. Give common beginner mistakes and explain how to correct them.
+8. Avoid unnecessarily complicated explanations.
+
+FORMAT / AUDIENCE / TONE:
+Use numbered headings, short explanations, Python code blocks, and outputs. Make the lesson beginner-friendly, practical, and easy to understand.
 ```
 
 ## Scores (1 to 5)
-| Tool | Version | Relevance | Format | Tone | Accuracy |
-|------|---------|-----------|--------|------|----------|
-| ChatGPT | before | 5 | 4 | 2 | 1 |
-| ChatGPT | after | 5 | 5 | 3 | 4 |
-| Gemini | before | 4 | 5 | 2 | 1 |
-| Gemini | after | 5 | 5 | 4 | 5 |
-| Claude | before | 1 | 2 | 1 | 2 |
-| Claude | after | 2 | 1 | 1 | 1 |
-| Copilot | before | 2 | 1 | 1 | 1 |
-| Copilot | after | 3 | 2 | 3 | 2 |
+Tool	Version	Relevance	Format	Tone	Accuracy
+ChatGPT	Before	  3	       2	   3	     2
+ChatGPT	After	    5	       5	   5	     5
+Gemini	Before	  3	       3	   3	     3
+Gemini	After	    5	       5	   4	     5
+Claude	Before	  3	       2	   3	     3
+Claude	After	    5	       5	   5	     5
+Copilot	Before	  3	       3	   3	     3
+Copilot	After	    5	       4	   4	     5
 
 ## Failure observed
-
+- The weak prompt did not specify which Python topics to teach.
+- It did not mention the student's skill level.
+- It did not request examples or program outputs.
+- The explanation could be too general.
+  
 ## Change made
-
+- Added a clear role as a Python tutor.
+- Specified the beginner-to-intermediate learning level.
+- Added a list of required Python topics.
+- Requested practical programs and expected outputs.
+- Specified a simple explanation format.
+  
 ## Result after change
-Improved / No change / Worse
+Improved
+The improved prompt provides more structured explanations, practical examples, and beginner-friendly Python programs.
 
 ## Honest conclusion
+A weak prompt gives only a general instruction, while a strong prompt provides role, task, context, constraints, and output format. This helps AI tools generate more relevant and useful responses.
