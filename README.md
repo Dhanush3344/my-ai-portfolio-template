@@ -5,7 +5,7 @@ This repository contains my practical work, AI-assisted coding activities and mi
 ## Student Information
 
 - **Name:** Dhanush RK
-- **Course:** [your course]
+- **Course:** [BE CSE]
 - **Programme:** T.I.M.E. Generative AI Module
 - **Project ID:** AI-16
 - **Project Name:** City Air Quality Report Generator
