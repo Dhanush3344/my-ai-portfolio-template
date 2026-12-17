@@ -2,28 +2,31 @@ Dear Ms. Mega Priya,
 
 I hope you are doing well.
 
-I am writing to express my interest in the AI Engineer position at VertexNova Technologies. As a fresher with a strong interest in Artificial Intelligence and software development, I am eager to apply my technical skills to real-world projects.
+I am writing to apply for the AI Engineer position at VertexNova Technologies. I am a fresher with a strong interest in Artificial Intelligence and software development. I am excited to learn and use my skills in real-world projects.
 
-My technical skills include:
+**My Technical Skills:**
+- Programming Language: Python
+- Library: Pandas
+- AI Technologies: LLMs and Prompt Engineering
+- API: Groq API
+- Framework: Streamlit
+- Tools: Git and GitHub
 
-• Programming language: Python
-• Library: Pandas
-• AI technologies: Large Language Models (LLMs), Prompt Engineering, Groq API
-• Framework: Streamlit
-• Tools: Git and GitHub
+**My Project: City Air Quality Report Generator**
 
-I have developed City Air Quality Report Generator, a Streamlit application that turns daily air-quality CSV data into a clear weekly public report. Pandas calculates the statistics and AQI categories, while an LLM through the Groq API writes the summary and general safety precautions. The app also compares two cities and rejects AI reports whose AQI category does not match the calculated one.
+I developed a Streamlit application that uses air-quality CSV data to generate weekly reports. It uses Pandas to calculate AQI values and an LLM through the Groq API to generate summaries and safety suggestions. It also compares two cities.
 
-Live app: https://app-template-kit---44110150-9jmqdos8wnnps8ueo25xkn.streamlit.app/
-Project repository: https://github.com/Dhanush3344/my-ai-portfolio-template
+**Live App:** https://app-template-kit---44110150-9jmqdos8wnnps8ueo25xkn.streamlit.app/
 
-I am a curious, adaptable and self-motivated learner who enjoys solving problems. I am confident that my willingness to learn and dedication would allow me to contribute to your engineering team.
+**GitHub Repository:** https://github.com/Dhanush3344/my-ai-portfolio-template
 
-I would appreciate the opportunity to discuss my application and demonstrate the project. Thank you for your time and consideration.
+I am a quick learner, self-motivated, and interested in improving my technical skills. I would be happy to get an opportunity to join your team and contribute to your projects.
 
-Best regards,
-Dhanush RK
-Email: [rkdkaviraja05@gmail.com]
-Phone: [6374431299]
-GitHub: https://github.com/Dhanush3344
-LinkedIn: [your LinkedIn URL]
+Thank you for your time and consideration. I look forward to hearing from you.
+
+Best regards,  
+**Dhanush RK**  
+Email: rkdkaviraja05@gmail.com  
+Phone: 6374431299  
+GitHub: https://github.com/Dhanush3344  
+LinkedIn: dhanushlinkdein.com
