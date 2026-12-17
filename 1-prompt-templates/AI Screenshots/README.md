@@ -1,9 +1,1 @@
-my-ai-portfolio-template/
-│
-├── 1-prompt-templates/
-│   └── AI-Screenshots/
-│       ├── ChatGPT.png
-│       ├── Claude.png
-│       ├── Copilot.png
-│       └── Gemini.png
-
+https://chatgpt.com/s/i_6b236d58bc5481919f97005f6a93e0fd
